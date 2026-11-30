@@ -53,3 +53,28 @@ Pre-auth RCE. My own CVE. No credentials required.
 </tr>
 <tr>
 <td><b><a href="https://github.com/xl337x/uploadpwner">uploadpwner</a></b> <sub>v6.0</sub></td>
+<td>Universal file upload exploitation framework. Threaded two-phase matrix, smart mode, character injection, interactive webshell.</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/xl337x/AuthFinder">AuthFinder</a></b></td>
+<td>Multi-protocol access discovery and command execution engine. WinRM, SMBexec, WMI, PsExec, ATExec, MSSQL, RDP, SSH.</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/xl337x/Wizard-Octopus">Wizard-Octopus</a></b></td>
+<td>Multi-tenant IOC blocker for Microsoft Defender. Python-generated PowerShell, OAuth2, auto-defang repair.</td>
+</tr>
+</table>
+
+<div align="center">
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=141414&text=03%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=f8f4eb&fontAlignY=55" width="100%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
