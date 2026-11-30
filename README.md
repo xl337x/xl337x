@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xl337x/xl337x/main/assets/robot-lineup.png" width="100%" alt="xl337x robot crew"/>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=141414&text=mahdiesta%20%2F%20xl337x&fontSize=52&fontColor=f8f4eb&fontAlignY=42&desc=Penetration%20Tester%20%40%20Wizard%20Cyber%20%C2%B7%20Amman%2C%20Jordan&descSize=18&descAlignY=76&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=4000&pause=4000&color=141414&background=F8F4EB&center=true&vCenter=true&width=760&height=56&repeat=false&lines=i+go+where+the+permissions+end." alt="i go where the permissions end."/>
@@ -55,28 +53,3 @@ Pre-auth RCE. My own CVE. No credentials required.
 </tr>
 <tr>
 <td><b><a href="https://github.com/xl337x/uploadpwner">uploadpwner</a></b> <sub>v6.0</sub></td>
-<td>Universal file upload exploitation framework. Threaded two-phase matrix, smart mode, character injection, interactive webshell.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/xl337x/AuthFinder">AuthFinder</a></b></td>
-<td>Multi-protocol access discovery and command execution engine. WinRM, SMBexec, WMI, PsExec, ATExec, MSSQL, RDP, SSH.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/xl337x/Wizard-Octopus">Wizard-Octopus</a></b></td>
-<td>Multi-tenant IOC blocker for Microsoft Defender. Python-generated PowerShell, OAuth2, auto-defang repair.</td>
-</tr>
-</table>
-
-<div align="center">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=141414&text=03%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=f8f4eb&fontAlignY=55" width="100%"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg" width="100%"/>
-</picture>
-
-</div>
