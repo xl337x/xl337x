@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=141414&text=mahdiesta%20%2F%20xl337x&fontSize=52&fontColor=f8f4eb&fontAlignY=42&desc=Penetration%20Tester%20%40%20Wizard%20Cyber%20%C2%B7%20Amman%2C%20Jordan&descSize=18&descAlignY=76&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=4000&pause=4000&color=141414&background=F8F4EB&center=true&vCenter=true&width=760&height=56&repeat=false&lines=i+go+where+the+permissions+end." alt="i go where the permissions end."/>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=700&size=28&duration=4000&pause=4000&color=141414&background=FFECD2&center=true&vCenter=true&width=760&height=60&repeat=false&lines=i+go+where+the+permissions+end." alt="i go where the permissions end."/>
 
 I test Active Directory environments and web applications, and I build the tooling I use to do it.
 
@@ -10,13 +8,13 @@ I test Active Directory environments and web applications, and I build the tooli
 <br/>
 <sub>B.Sc. Network Engineering & Security, Jordan University of Science and Technology</sub>
 
-<br/><br/>
+<br/>
 
-<a href="https://linkedin.com/in/shammari"><img src="https://img.shields.io/badge/LinkedIn-shammari-141414?style=flat-square&logo=linkedin&logoColor=f8f4eb"/></a>
+<a href="https://linkedin.com/in/shammari"><img src="https://img.shields.io/badge/LinkedIn-shammari-141414?style=flat-square&logo=linkedin&logoColor=FFECD2"/></a>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=141414&text=01%20%C2%B7%20DISCLOSED&fontSize=22&fontColor=f8f4eb&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=01%20%C2%B7%20DISCLOSED&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
 
 </div>
 
@@ -34,9 +32,7 @@ Pre-auth RCE. My own CVE. No credentials required.
 
 <div align="center">
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=141414&text=02%20%C2%B7%20ARSENAL&fontSize=22&fontColor=f8f4eb&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=02%20%C2%B7%20ARSENAL&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
 
 <sub><i>Authorized testing only.</i></sub>
 
@@ -67,9 +63,7 @@ Pre-auth RCE. My own CVE. No credentials required.
 
 <div align="center">
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=141414&text=03%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=f8f4eb&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=03%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake-dark.svg"/>
